@@ -204,6 +204,9 @@ Deno.serve(async (req) => {
   const direccion = `${data.localidad}, ${data.provincia}`
   const mensaje = data.mensaje || `Consulta sobre ${data.curso} desde academiasolar.com.ar`
 
+  // contact_messages.external_id es único: tiene que ser distinto en cada envío.
+  const externalId = `academiasolar.com.ar:${crypto.randomUUID()}`
+
   const id = await sql.begin(async (tx) => {
     const [cm] = await tx`
       insert into public.contact_messages
@@ -211,7 +214,7 @@ Deno.serve(async (req) => {
          category, subcategory, interest, address, consent, external_id, last_activity_at)
       values
         (${data.nombre}, ${data.email}, ${data.telefono}, ${mensaje}, 'CONTACT', 'NEW', now(), now(), 'academia', 'form',
-         'academia', ${data.curso}, 'informacion', ${direccion}, ${data.consentimiento}, 'academiasolar.com.ar', now())
+         'academia', ${data.curso}, 'informacion', ${direccion}, ${data.consentimiento}, ${externalId}, now())
       returning id`
     await tx`
       insert into public.crm_leads
