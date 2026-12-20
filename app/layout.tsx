@@ -98,6 +98,8 @@ export default function RootLayout({
         <JsonLd data={organizationJsonLd} />
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
+        {/* Visitas: CRM de SolarPower → Herramientas → Análisis de visitas web */}
+        <script async src="https://www.solarpower.com.ar/t.js" data-sitio="academiasolar" />
       </body>
     </html>
   )
