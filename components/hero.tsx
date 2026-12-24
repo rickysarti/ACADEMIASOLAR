@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react"
 import Link from "next/link"
 import Image from "next/image"
-import { ArrowRight, Check, Cpu, FlaskConical } from "lucide-react"
+import { ArrowRight, Check } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Eyebrow } from "@/components/brand/section"
 
@@ -93,45 +93,22 @@ export function Hero() {
         </div>
 
         {/* Imagen */}
-        <div className="relative mx-auto w-full max-w-md lg:max-w-none">
-          <div className="bg-amanecer absolute -top-8 -right-8 h-48 w-48 rounded-full opacity-40 blur-3xl sm:h-64 sm:w-64" aria-hidden="true" />
-          <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] ring-1 ring-white/15 sm:aspect-[5/6]">
+        <figure className="relative mx-auto w-full max-w-lg lg:max-w-none">
+          <div className="relative aspect-[4/3] overflow-hidden rounded-[2rem] bg-ink-900 ring-1 ring-white/15 sm:aspect-[5/6]">
             <Image
               src="/images/hero-solar-installation.jpg"
-              alt="Equipo de SolarPower instalando paneles solares en Buenos Aires"
+              alt="Técnicos inspeccionando una estructura de paneles fotovoltaicos en terreno"
               fill
               priority
               sizes="(max-width: 1024px) 90vw, 45vw"
               className="object-cover"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-ink-950/70 via-transparent to-transparent" />
-            <div className="absolute inset-x-4 bottom-4 sm:inset-x-5 sm:bottom-5">
-              <p className="font-display text-lg font-bold leading-tight sm:text-xl">No aprendés solo en un aula.</p>
-              <p className="font-display text-lg font-bold leading-tight text-sol-300 sm:text-xl">Practicás en terreno.</p>
-            </div>
           </div>
-
-          <div className="absolute -left-3 top-8 flex items-center gap-3 rounded-2xl bg-white px-4 py-3 text-ink-950 shadow-2xl sm:-left-8">
-            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-sol-100">
-              <FlaskConical className="h-5 w-5 text-sol-700" />
-            </span>
-            <span className="text-sm font-semibold leading-tight">
-              Laboratorio
-              <br />
-              de pruebas
-            </span>
-          </div>
-          <div className="absolute -right-3 top-1/2 flex items-center gap-3 rounded-2xl bg-white px-4 py-3 text-ink-950 shadow-2xl sm:-right-6">
-            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-verde-100">
-              <Cpu className="h-5 w-5 text-verde-700" />
-            </span>
-            <span className="text-sm font-semibold leading-tight">
-              IA aplicada
-              <br />
-              al sector
-            </span>
-          </div>
-        </div>
+          <figcaption className="mt-3 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 px-1">
+            <span className="font-display text-base font-bold text-white">Práctica en terreno y laboratorio</span>
+            <span className="text-xs text-white/60">Imagen ilustrativa</span>
+          </figcaption>
+        </figure>
       </div>
     </section>
   )

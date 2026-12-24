@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Climatización Solar para Piscinas | Academia Solar",
     description: "3 semanas 100% online. Un nicho en crecimiento con excelente rentabilidad.",
-    images: ["/images/course-installer.jpg"],
+    images: ["/images/course-pool.jpg"],
   },
 }
 
@@ -23,7 +23,7 @@ export default function ClimatizacionPiscinasPage() {
       duration="3 semanas"
       modality="100% Online"
       level="Principiante"
-      image="/images/course-installer.jpg"
+      image="/images/course-pool.jpg"
       features={[
         "Colectores solares termicos vs paneles fotovoltaicos",
         "Dimensionado de sistemas para piscinas residenciales y comerciales",

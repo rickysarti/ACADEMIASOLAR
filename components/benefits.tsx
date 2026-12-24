@@ -44,12 +44,12 @@ export function Benefits() {
           <div className="relative min-h-[20rem] lg:row-span-2 overflow-hidden rounded-3xl bg-ink-950 sm:col-span-2 lg:col-span-1">
             <Image
               src="/images/ai-solar-training.jpg"
-              alt="Clase de diseño solar asistido por inteligencia artificial"
+              alt="Personas trabajando con herramientas digitales de análisis solar en un aula"
               fill
               sizes="(max-width: 1024px) 100vw, 33vw"
-              className="object-cover opacity-60"
+              className="object-cover"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-ink-950 via-ink-950/40 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-ink-950 via-ink-950/55 to-transparent" />
             <div className="absolute inset-x-6 bottom-6 text-white">
               <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-amanecer">
                 <Cpu className="h-6 w-6 text-ink-950" />

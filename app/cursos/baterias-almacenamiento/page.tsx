@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Baterías y Almacenamiento Solar | Academia Solar",
     description: "3 semanas 100% online. Especialización en sistemas con almacenamiento de energía.",
-    images: ["/images/course-installer.jpg"],
+    images: ["/images/course-batteries.jpg"],
   },
 }
 
@@ -23,7 +23,7 @@ export default function BateriasAlmacenamientoPage() {
       duration="3 semanas"
       modality="100% Online"
       level="Intermedio"
-      image="/images/course-installer.jpg"
+      image="/images/course-batteries.jpg"
       features={[
         "Tipos de baterías: litio LFP, NMC, AGM, GEL y de flujo",
         "Dimensionado de bancos de baterías para sistemas reales",

@@ -47,16 +47,19 @@ export function WhyChoose() {
         <div className="mt-12 grid gap-4 sm:mt-16 lg:grid-cols-[1.15fr_1fr] lg:gap-6">
           <div className="relative min-h-[18rem] overflow-hidden rounded-[2rem] sm:min-h-[24rem]">
             <Image
-              src="/images/course-installer.jpg"
-              alt="Instalador fijando un panel solar"
+              src="/images/method-lab.jpg"
+              alt="Práctica supervisada de montaje fotovoltaico en un laboratorio de formación"
               fill
               sizes="(max-width: 1024px) 100vw, 55vw"
               className="object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-ink-950/80 via-ink-950/10 to-transparent" />
+            <span className="absolute top-3 left-3 rounded-full bg-ink-950/80 px-3 py-1 text-xs text-white">
+              Imagen ilustrativa
+            </span>
             <div className="absolute inset-x-5 bottom-5 sm:inset-x-7 sm:bottom-7">
               <p className="max-w-sm font-display text-2xl font-bold leading-tight text-white sm:text-3xl">
-                Equipo docente: profesionales activos de SolarPower Argentina.
+                Aprendé con equipos y herramientas de trabajo.
               </p>
             </div>
           </div>

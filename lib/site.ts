@@ -101,12 +101,12 @@ export const mainCourses: CourseSummary[] = [
 ]
 
 export const shortCourses: CourseSummary[] = [
-  { title: "Introducción a la Energía Solar", duration: "2 hs", modality: "Online", free: true, href: "/cursos/introduccion", image: "/images/hero-solar-installation.jpg" },
-  { title: "Electricidad Básica para Solar", duration: "4 semanas", modality: "Online", href: "/cursos/electricidad-basica", image: "/images/course-installer.jpg" },
-  { title: "Baterías y Almacenamiento", duration: "3 semanas", modality: "Online", href: "/cursos/baterias-almacenamiento", image: "/images/course-installer.jpg" },
-  { title: "Normativa Solar Argentina", duration: "2 semanas", modality: "Online", href: "/cursos/normativa-solar", image: "/images/course-analyst.jpg" },
-  { title: "Solar para el Agro", duration: "4 semanas", modality: "Online", href: "/cursos/solar-agro", image: "/images/hero-solar-installation.jpg" },
-  { title: "Climatización de Piscinas", duration: "3 semanas", modality: "Online", href: "/cursos/climatizacion-piscinas", image: "/images/course-installer.jpg" },
+  { title: "Introducción a la Energía Solar", duration: "2 hs", modality: "Online", free: true, href: "/cursos/introduccion", image: "/images/course-intro.jpg" },
+  { title: "Electricidad Básica para Solar", duration: "4 semanas", modality: "Online", href: "/cursos/electricidad-basica", image: "/images/course-electricity.jpg" },
+  { title: "Baterías y Almacenamiento", duration: "3 semanas", modality: "Online", href: "/cursos/baterias-almacenamiento", image: "/images/course-batteries.jpg" },
+  { title: "Normativa Solar Argentina", duration: "2 semanas", modality: "Online", href: "/cursos/normativa-solar", image: "/images/course-regulations.jpg" },
+  { title: "Solar para el Agro", duration: "4 semanas", modality: "Online", href: "/cursos/solar-agro", image: "/images/course-agro.jpg" },
+  { title: "Climatización de Piscinas", duration: "3 semanas", modality: "Online", href: "/cursos/climatizacion-piscinas", image: "/images/course-pool.jpg" },
 ]
 
 /** Opciones del campo "curso de interés" del formulario de contacto. */

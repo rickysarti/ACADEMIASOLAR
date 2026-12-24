@@ -18,7 +18,6 @@ import {
 } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Eyebrow } from "@/components/brand/section"
-import { LogoMark } from "@/components/brand/logo"
 import { JsonLd } from "@/components/json-ld"
 import { MobileCtaBar } from "@/components/mobile-cta-bar"
 import { CONTACT_EMAIL, SITE_URL, contactUrl, mainCourses, shortCourses } from "@/lib/site"
@@ -154,20 +153,12 @@ export function CoursePage({
             )}
           </div>
 
-          <div className="relative hidden lg:block">
-            <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] ring-1 ring-white/15">
-              <Image src={image} alt={title} fill priority sizes="40vw" className="object-cover" />
-              <div className="absolute inset-0 bg-gradient-to-t from-ink-950/60 to-transparent" />
+          <figure className="relative mx-auto w-full max-w-2xl lg:max-w-none">
+            <div className="relative aspect-[4/3] overflow-hidden rounded-[2rem] bg-ink-900 ring-1 ring-white/15">
+              <Image src={image} alt={title} fill priority sizes="(max-width: 1024px) 100vw, 40vw" className="object-cover" />
             </div>
-            <div className="absolute -bottom-5 -left-6 flex items-center gap-3 rounded-2xl bg-white px-4 py-3 text-ink-950 shadow-2xl">
-              <LogoMark className="h-9 w-9" />
-              <span className="text-sm font-semibold leading-tight">
-                Terreno y
-                <br />
-                laboratorio
-              </span>
-            </div>
-          </div>
+            <figcaption className="mt-2 px-1 text-right text-xs text-white/60">Imagen ilustrativa</figcaption>
+          </figure>
         </div>
 
         {/* Datos clave */}
@@ -190,13 +181,6 @@ export function CoursePage({
           </dl>
         </div>
       </section>
-
-      {/* Mobile: imagen del curso */}
-      <div className="bg-paper px-4 pt-8 sm:px-6 lg:hidden">
-        <div className="relative mx-auto aspect-[16/9] max-w-3xl overflow-hidden rounded-3xl">
-          <Image src={image} alt={title} fill sizes="100vw" className="object-cover" />
-        </div>
-      </div>
 
       {/* Qué vas a aprender + requisitos */}
       <section className="bg-paper py-14 sm:py-20">

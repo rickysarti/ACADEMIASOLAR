@@ -35,7 +35,7 @@ export function Courses() {
               href={course.href}
               className="group flex flex-col overflow-hidden rounded-[1.75rem] bg-white ring-1 ring-ink-950/8 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl hover:shadow-ink-950/10"
             >
-              <div className="relative aspect-[16/9] overflow-hidden">
+              <div className="relative aspect-[16/10] overflow-hidden bg-ink-900">
                 <Image
                   src={course.image}
                   alt=""
@@ -43,7 +43,6 @@ export function Courses() {
                   sizes="(max-width: 768px) 100vw, 50vw"
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-ink-950/50 to-transparent" />
                 {course.featured && (
                   <span className="absolute top-4 left-4 rounded-full bg-sol-500 px-3 py-1 text-xs font-bold text-ink-950">
                     Más elegido
@@ -100,26 +99,28 @@ export function Courses() {
             <h3 className="text-2xl font-bold text-ink-950 sm:text-3xl">Cursos cortos y especializaciones</h3>
             <p className="text-ink-700">Conocimientos puntuales en pocas semanas, 100% online.</p>
           </div>
-          <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {shortCourses.map((course) => (
               <Link
                 key={course.href}
                 href={course.href}
-                className="group flex items-center gap-4 rounded-2xl bg-white p-4 ring-1 ring-ink-950/8 transition-all hover:ring-sol-400 active:bg-sol-50"
+                className="group flex flex-col overflow-hidden rounded-2xl bg-white ring-1 ring-ink-950/8 transition-all hover:shadow-lg hover:ring-sol-400 focus-visible:ring-sol-400 active:bg-sol-50"
               >
-                <div className="relative h-14 w-14 flex-shrink-0 overflow-hidden rounded-xl">
-                  <Image src={course.image} alt="" fill sizes="56px" className="object-cover" />
+                <div className="relative aspect-[16/9] overflow-hidden bg-ink-900">
+                  <Image src={course.image} alt="" fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" className="object-cover transition-transform duration-700 group-hover:scale-105" />
                 </div>
-                <div className="min-w-0 flex-1">
-                  <p className="font-semibold leading-snug text-ink-950">{course.title}</p>
-                  <p className="mt-1 flex items-center gap-2 text-sm text-ink-500">
-                    {course.free ? (
-                      <span className="rounded-full bg-verde-100 px-2 py-0.5 text-xs font-bold text-verde-700">Gratis</span>
-                    ) : null}
-                    {course.duration} · {course.modality}
-                  </p>
+                <div className="flex flex-1 items-center gap-3 p-4 sm:p-5">
+                  <div className="min-w-0 flex-1">
+                    <p className="font-display text-lg font-bold leading-snug text-ink-950">{course.title}</p>
+                    <p className="mt-2 flex flex-wrap items-center gap-2 text-sm text-ink-500">
+                      {course.free && (
+                        <span className="rounded-full bg-verde-100 px-2 py-0.5 text-xs font-bold text-verde-700">Gratis</span>
+                      )}
+                      {course.duration} · {course.modality}
+                    </p>
+                  </div>
+                  <ArrowRight className="h-5 w-5 flex-shrink-0 text-ink-300 transition-all group-hover:translate-x-1 group-hover:text-sol-600" />
                 </div>
-                <ArrowRight className="h-5 w-5 flex-shrink-0 text-ink-300 transition-all group-hover:translate-x-1 group-hover:text-sol-600" />
               </Link>
             ))}
           </div>

@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Solar para el Agro | Academia Solar",
     description: "4 semanas 100% online. Bombeo solar, electrificación rural y sistemas para el campo.",
-    images: ["/images/hero-solar-installation.jpg"],
+    images: ["/images/course-agro.jpg"],
   },
 }
 
@@ -23,7 +23,7 @@ export default function SolarAgroPage() {
       duration="4 semanas"
       modality="100% Online"
       level="Intermedio"
-      image="/images/hero-solar-installation.jpg"
+      image="/images/course-agro.jpg"
       features={[
         "Bombeo solar fotovoltaico para agua y riego",
         "Dimensionado de sistemas para campo y tambo",

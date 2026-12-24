@@ -30,12 +30,15 @@ export function Backing() {
           <div className="relative order-2 lg:order-1">
             <div className="relative aspect-[4/3] overflow-hidden rounded-[2rem]">
               <Image
-                src="/images/course-diploma.jpg"
-                alt="Profesional certificado en energía solar frente a una instalación"
+                src="/images/backing-solar.jpg"
+                alt="Instalación fotovoltaica sobre una cubierta industrial, imagen ilustrativa"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"
               />
+              <span className="absolute top-3 left-3 rounded-full bg-ink-950/80 px-3 py-1 text-xs text-white">
+                Imagen ilustrativa
+              </span>
             </div>
             <div className="absolute -bottom-5 left-5 right-5 rounded-2xl bg-ink-950 p-5 text-white shadow-2xl sm:left-auto sm:right-6 sm:max-w-xs">
               <p className="text-xs font-semibold uppercase tracking-[0.16em] text-sol-300">Una iniciativa de</p>

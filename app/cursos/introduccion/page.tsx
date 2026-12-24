@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Curso Gratuito Introducción a la Energía Solar | Academia Solar",
     description: "2 horas 100% gratis. Aprendé los fundamentos de la energía solar en Argentina.",
-    images: ["/images/hero-solar-installation.jpg"],
+    images: ["/images/course-intro.jpg"],
   },
 }
 
@@ -23,7 +23,7 @@ export default function IntroduccionPage() {
       duration="2 horas"
       modality="100% Online"
       level="Principiante"
-      image="/images/hero-solar-installation.jpg"
+      image="/images/course-intro.jpg"
       isFree={true}
       features={[
         "Entender que es la energía solar fotovoltaica",

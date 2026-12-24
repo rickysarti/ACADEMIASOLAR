@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Electricidad Básica para Solar | Academia Solar",
     description: "4 semanas 100% online. El curso preparatorio ideal para futuros instaladores solares.",
-    images: ["/images/course-installer.jpg"],
+    images: ["/images/course-electricity.jpg"],
   },
 }
 
@@ -23,7 +23,7 @@ export default function ElectricidadBasicaPage() {
       duration="4 semanas"
       modality="100% Online"
       level="Principiante"
-      image="/images/course-installer.jpg"
+      image="/images/course-electricity.jpg"
       features={[
         "Conceptos de voltaje, corriente y potencia aplicados a solar",
         "Lectura e interpretación de diagramas eléctricos",

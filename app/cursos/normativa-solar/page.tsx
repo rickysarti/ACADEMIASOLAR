@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Normativa Solar Argentina | Academia Solar",
     description: "2 semanas 100% online. Ley 27.424, trámites ante distribuidoras y netmetering.",
-    images: ["/images/course-analyst.jpg"],
+    images: ["/images/course-regulations.jpg"],
   },
 }
 
@@ -23,7 +23,7 @@ export default function NormativaSolarPage() {
       duration="2 semanas"
       modality="100% Online"
       level="Principiante"
-      image="/images/course-analyst.jpg"
+      image="/images/course-regulations.jpg"
       features={[
         "Ley 27.424 de Generación Distribuida y sus decretos",
         "Marco regulatorio del ENRE y provincias",
