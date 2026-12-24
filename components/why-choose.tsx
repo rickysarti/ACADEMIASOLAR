@@ -48,7 +48,7 @@ export function WhyChoose() {
           <div className="relative min-h-[18rem] overflow-hidden rounded-[2rem] sm:min-h-[24rem]">
             <Image
               src="/images/method-lab.jpg"
-              alt="Práctica supervisada de montaje fotovoltaico en un laboratorio de formación"
+              alt="Demostración de perfiles de aluminio y grampas para el montaje fotovoltaico"
               fill
               sizes="(max-width: 1024px) 100vw, 55vw"
               className="object-cover"

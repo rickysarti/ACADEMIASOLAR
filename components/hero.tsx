@@ -97,7 +97,7 @@ export function Hero() {
           <div className="relative aspect-[4/3] overflow-hidden rounded-[2rem] bg-ink-900 ring-1 ring-white/15 sm:aspect-[5/6]">
             <Image
               src="/images/hero-solar-installation.jpg"
-              alt="Técnicos inspeccionando una estructura de paneles fotovoltaicos en terreno"
+              alt="Vista aérea de técnicos trabajando en una instalación fotovoltaica sobre una cubierta plana"
               fill
               priority
               sizes="(max-width: 1024px) 90vw, 45vw"
@@ -106,7 +106,7 @@ export function Hero() {
           </div>
           <figcaption className="mt-3 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 px-1">
             <span className="font-display text-base font-bold text-white">Práctica en terreno y laboratorio</span>
-            <span className="text-xs text-white/60">Imagen ilustrativa</span>
+            <span className="text-xs text-white/60">Imagen basada en una obra real</span>
           </figcaption>
         </figure>
       </div>

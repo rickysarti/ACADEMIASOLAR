@@ -31,13 +31,13 @@ export function Backing() {
             <div className="relative aspect-[4/3] overflow-hidden rounded-[2rem]">
               <Image
                 src="/images/backing-solar.jpg"
-                alt="Instalación fotovoltaica sobre una cubierta industrial, imagen ilustrativa"
+                alt="Detalle de paneles fotovoltaicos y grampas de fijación sobre una cubierta, a partir de una obra real"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"
               />
               <span className="absolute top-3 left-3 rounded-full bg-ink-950/80 px-3 py-1 text-xs text-white">
-                Imagen ilustrativa
+                Imagen basada en una obra real
               </span>
             </div>
             <div className="absolute -bottom-5 left-5 right-5 rounded-2xl bg-ink-950 p-5 text-white shadow-2xl sm:left-auto sm:right-6 sm:max-w-xs">
